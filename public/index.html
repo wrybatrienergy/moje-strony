@@ -815,6 +815,302 @@ width:100%;
     color: #0B1F3A;
 }
 
+
+/* Wewnętrzne rozwijane podpunkty */
+.legal-content {
+    padding: 8px 0;
+}
+
+.legal-subitem {
+    background: #f5f8fa;
+    border: 1px solid #e1e8ed;
+    border-radius: 9px;
+    margin: 10px 0;
+    padding: 0 15px;
+}
+
+.legal-subitem summary {
+    color: #172b45;
+    font-weight: 600;
+    font-size: 15px;
+    padding: 15px 25px 15px 0;
+    cursor: pointer;
+}
+
+.legal-subitem p {
+    color: #344456;
+    font-size: 14px;
+    line-height: 1.7;
+    margin: 0 0 14px;
+}
+
+.legal-reference {
+    background: #fff;
+    border: 1px solid #e1e8ed;
+    border-radius: 8px;
+    padding: 14px;
+    margin: 12px 0;
+}
+
+.legal-reference strong {
+    display: block;
+    margin-bottom: 7px;
+    color: #172b45;
+}
+
+.legal-reference a,
+.legal-content > a {
+    color: #16834b;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.legal-reference a:hover,
+.legal-content > a:hover {
+    text-decoration: underline;
+}
+
+.legal-thresholds {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+    margin: 14px 0;
+}
+
+.legal-threshold {
+    background: #fff;
+    border: 1px solid #dcebe1;
+    border-radius: 8px;
+    padding: 14px;
+}
+
+.legal-threshold strong {
+    display: block;
+    color: #16834b;
+    font-size: 23px;
+    margin-bottom: 5px;
+}
+
+.legal-threshold p {
+    margin: 0;
+}
+
+.legal-note {
+    background: #fff8e9;
+    border-left: 4px solid #d8a43a;
+    border-radius: 7px;
+    padding: 12px 14px;
+    margin: 14px 0;
+}
+
+.legal-note p {
+    margin: 5px 0 0;
+}
+
+@media (max-width: 600px) {
+    .legal-thresholds {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+.uc77-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    margin-top: 16px;
+    padding: 13px 22px;
+    background: linear-gradient(135deg, #16834b, #20a45f);
+    color: #ffffff !important;
+    font-size: 14px;
+    font-weight: 600;
+    text-decoration: none !important;
+    border-radius: 8px;
+    border: 1px solid #16834b;
+    box-shadow: 0 4px 12px rgba(22, 131, 75, 0.18);
+    transition: all 0.25s ease;
+}
+
+.uc77-button:hover {
+    background: #116b3d;
+    border-color: #116b3d;
+    box-shadow: 0 6px 16px rgba(22, 131, 75, 0.25);
+    transform: translateY(-2px);
+}
+
+.uc77-button-arrow {
+    font-size: 19px;
+    transition: transform 0.25s ease;
+}
+
+.uc77-button:hover .uc77-button-arrow {
+    transform: translateX(4px);
+}
+
+.uc77-button:focus-visible {
+    outline: 3px solid #8bcba7;
+    outline-offset: 3px;
+}
+
+
+/* Większy i bardziej czytelny tekst w głównych kafelkach */
+.faq-item > p,
+.faq-item > .legal-content {
+    font-size: 16px;
+    line-height: 1.8;
+    color: #263445;
+}
+
+/* Tekst w wewnętrznych podpunktach */
+.legal-subitem p {
+    font-size: 15.5px;
+    line-height: 1.8;
+    color: #344456;
+}
+
+/* Większe i wyraźniejsze nagłówki podpunktów */
+.legal-subitem summary {
+    font-size: 16px;
+    font-weight: 650;
+    line-height: 1.5;
+    padding-top: 17px;
+    padding-bottom: 17px;
+}
+
+/* Większe nagłówki sekcji */
+.legal-content h4 {
+    font-size: 18px;
+    line-height: 1.5;
+    margin: 22px 0 12px;
+}
+
+/* Więcej miejsca na tekst w blokach prawnych */
+.legal-reference {
+    padding: 20px 22px;
+}
+
+.legal-reference p {
+    font-size: 15.5px;
+    line-height: 1.8;
+}
+
+/* Większe kafelki z progami */
+.legal-threshold {
+    padding: 20px;
+}
+
+.legal-threshold strong {
+    font-size: 28px;
+}
+
+.legal-threshold p {
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+/* Czytelniejsza informacja o statusie UC77 */
+.legal-note {
+    padding: 18px 20px;
+}
+
+.legal-note p {
+    font-size: 15.5px;
+    line-height: 1.8;
+}
+
+/* Przyciski z dokumentami */
+.uc77-button {
+    font-size: 15px;
+    padding: 14px 23px;
+}
+
+/* Wersja mobilna */
+@media (max-width: 600px) {
+    .faq-item > p,
+    .faq-item > .legal-content,
+    .legal-subitem p {
+        font-size: 15px;
+        line-height: 1.75;
+    }
+
+    .legal-subitem summary {
+        font-size: 15px;
+    }
+}
+
+
+/* Usunięcie nadmiernych pustych przestrzeni w kafelkach */
+.faq-item {
+    min-height: unset !important;
+    height: auto !important;
+    padding: 0 !important;
+    margin-bottom: 12px !important;
+}
+
+/* Nagłówki głównych kafelków */
+.faq-item > summary {
+    padding: 15px 20px !important;
+    min-height: unset !important;
+    line-height: 1.4 !important;
+}
+
+/* Treść po rozwinięciu głównego kafelka */
+.faq-item > p,
+.faq-item > .legal-content {
+    padding: 12px 20px 16px !important;
+    margin: 0 !important;
+}
+
+/* Wewnętrzne rozwijane kafelki */
+.legal-subitem {
+    min-height: unset !important;
+    height: auto !important;
+    padding: 0 14px !important;
+    margin: 8px 0 !important;
+}
+
+/* Nagłówki wewnętrznych kafelków */
+.legal-subitem > summary {
+    padding: 12px 24px 12px 0 !important;
+    line-height: 1.4 !important;
+}
+
+/* Tekst wewnątrz podpunktów */
+.legal-subitem > p,
+.legal-subitem > .legal-reference,
+.legal-subitem > .legal-thresholds,
+.legal-subitem > .legal-note {
+    margin-top: 8px !important;
+    margin-bottom: 12px !important;
+}
+
+/* Usunięcie nadmiernych marginesów akapitów */
+.legal-content p,
+.legal-subitem p {
+    margin-top: 0;
+    margin-bottom: 10px;
+}
+
+/* Bez pustej przestrzeni na końcu treści */
+.legal-content > :last-child,
+.legal-subitem > :last-child {
+    margin-bottom: 0 !important;
+}
+
+
+/* Zmniejszenie odstępu między akapitami w podpunkcie UC77 */
+.legal-subitem p {
+    margin-top: 0 !important;
+    margin-bottom: 8px !important;
+    line-height: 1.65 !important;
+}
+
+.legal-subitem p + p {
+    margin-top: 0 !important;
+}
+
+
 </style>
 </head>
 
@@ -1343,10 +1639,128 @@ Raport przesłany na e-mail
 
 <h2 class="section-title">Ważne informacje</h2>
 
+
 <details class="faq-item">
-    <summary>Czy wynik jest opinią prawną?</summary>
-    <p>Nie. To wstępna kwalifikacja na podstawie danych użytkownika i aktualnej konfiguracji projektu przepisów.</p>
+    <summary>Podstawa prawna i interpretacja wyniku</summary>
+
+    <div class="legal-content">
+
+        <details class="legal-subitem">
+            <summary>Czy wynik kalkulatora jest opinią prawną?</summary>
+            <p>
+                Nie. Wynik kalkulatora stanowi wstępną analizę energetyczną
+                przedsiębiorstwa i ma charakter informacyjno-orientacyjny.
+                Nie jest opinią prawną, interpretacją indywidualną przepisów
+                ani formalnym potwierdzeniem spełnienia lub niespełnienia
+                obowiązków ustawowych.
+            </p>
+        </details>
+
+        <details class="legal-subitem">
+            <summary>Jakie przepisy stanowią podstawę analizy?</summary>
+
+            <div class="legal-reference">
+                <strong>Ustawa o efektywności energetycznej</strong>
+                <p>
+                    Ustawa z dnia 20 maja 2016 r. o efektywności energetycznej,
+                    w szczególności rozdział 5 (art. 36–38), dotyczący zasad
+                    przeprowadzania audytu energetycznego przedsiębiorstwa.
+                </p>
+                
+<a class="uc77-button"
+   href="https://dziennikustaw.gov.pl/DU/2024/1047"
+   target="_blank"
+   rel="noopener noreferrer">
+    <span>Zobacz tekst ustawy</span>
+    <span class="uc77-button-arrow">→</span>
+</a>
+
+            </div>
+
+            <div class="legal-reference">
+                <strong>Dyrektywa EED 2023/1791</strong>
+                <p>
+                    Dyrektywa Parlamentu Europejskiego i Rady (UE) 2023/1791
+                    z dnia 13 września 2023 r. w sprawie efektywności energetycznej,
+                    w szczególności art. 11.
+                </p>
+                
+<a class="uc77-button"
+   href="https://eur-lex.europa.eu/legal-content/PL/ALL/?uri=CELEX%3A32023L1791"
+   target="_blank"
+   rel="noopener noreferrer">
+    <span>Zobacz treść dyrektywy</span>
+    <span class="uc77-button-arrow">→</span>
+</a>
+
+            </div>
+        </details>
+
+        <details class="legal-subitem">
+            <summary>Co przewiduje projekt UC77?</summary>
+
+            <p class="uc77-text">
+    Uwzględniamy również kierunek zmian legislacyjnych wynikający
+    z projektu UC77 – projektu ustawy o zmianie ustawy o efektywności
+    energetycznej oraz niektórych innych ustaw, którego celem jest
+    wdrożenie do polskiego porządku prawnego wymagań dyrektywy EED.
+</p>
+           <p class="uc77-text">
+    Projekt przewiduje m.in. powiązanie obowiązków przedsiębiorstw
+    ze średnim rocznym zużyciem energii ze wszystkich nośników
+    w okresie ostatnich trzech lat.
+</p>
+
+            <div class="legal-thresholds">
+                <div class="legal-threshold">
+                    <strong>10 TJ</strong>
+                    <p>Proponowany próg obowiązku przeprowadzenia audytu energetycznego.</p>
+                </div>
+
+                <div class="legal-threshold">
+                    <strong>85 TJ</strong>
+                    <p>Proponowany próg obowiązku wdrożenia certyfikowanego systemu zarządzania energią.</p>
+                </div>
+            </div>
+
+            <div class="legal-note">
+                <strong>Ważne:</strong>
+                <p>
+                    UC77 jest projektem legislacyjnym, a nie obowiązującym aktem prawnym.
+                    Ostateczny zakres obowiązków należy ustalać na podstawie przepisów
+                    obowiązujących w dacie dokonywania oceny.
+                </p>
+            </div>
+
+            
+<a class="uc77-button"
+   href="https://www.gov.pl/web/premier/projekt-ustawy-o-zmianie-ustawy-o-efektywnosci-energetycznej-oraz-niektorych-innych-ustaw4"
+   target="_blank"
+   rel="noopener noreferrer">
+    <span>Zobacz projekt UC77</span>
+    <span class="uc77-button-arrow">→</span>
+</a>
+
+        </details>
+
+        <details class="legal-subitem">
+            <summary>Jaki jest charakter i jakie są ograniczenia wyniku?</summary>
+            <p>
+                Wynik kalkulatora opiera się na danych zadeklarowanych przez użytkownika,
+                przyjętych współczynnikach przeliczeniowych oraz założeniach metodycznych
+                narzędzia. Nie zastępuje szczegółowego audytu energetycznego, weryfikacji
+                dokumentacji przedsiębiorstwa ani indywidualnej analizy prawnej.
+            </p>
+            <p>
+                Ostateczna ocena obowiązków przedsiębiorstwa wymaga uwzględnienia pełnych
+                danych dotyczących zużycia energii, właściwych przepisów i sytuacji
+                konkretnego przedsiębiorstwa.
+            </p>
+        </details>
+
+    </div>
 </details>
+
 
 <details class="faq-item">
     <summary>Dlaczego potrzebne są 3 lata?</summary>
