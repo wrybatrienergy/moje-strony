@@ -67,13 +67,6 @@ display:flex;
 gap:30px;
 }
 
-.nav-links a{
-text-decoration:none;
-color:#374151;
-font-weight:600;
-}
-
-
 .nav-links a {
     text-decoration: none;
     color: #374151;
@@ -364,26 +357,6 @@ font-weight:700;
 margin-bottom:15px;
 }
 
-.faq-item{
-background:white;
-padding:25px;
-margin-bottom:15px;
-border-radius:16px;
-}
-
-/* Sekcja ważne informacje */
-
-.important-section {
-    background: linear-gradient(135deg, #0B1F3A, #1E3A8A);
-    padding: 55px 45px;
-    border-radius: 24px;
-    margin: 20px auto;
-    box-shadow: 0 12px 35px rgba(11, 31, 58, 0.15);
-}
-
-.important-section .section-title {
-    color: white;
-}
 
 /* Rozwijane pytania */
 
@@ -677,24 +650,6 @@ width:100%;
   border-radius: 8px;
 }
 
-@media(max-width:650px) {
-  .energy-row {
-    grid-template-columns: 1fr 1fr;
-  }
-
-  .energy-row .carrier-field {
-    grid-column: 1 / -1;
-  }
-
-  .energy-summary,
-  .check-list {
-    grid-template-columns: 1fr;
-  }
-
-  .nip-row {
-    flex-direction: column;
-  }
-}
 
 @media(max-width:650px) {
   .energy-row {
@@ -953,163 +908,360 @@ width:100%;
     outline-offset: 3px;
 }
 
-
-/* Większy i bardziej czytelny tekst w głównych kafelkach */
-.faq-item > p,
-.faq-item > .legal-content {
-    font-size: 16px;
-    line-height: 1.8;
-    color: #263445;
+/* Zmniejszenie odstępu wyłącznie między dwoma akapitami UC77 */
+.important-section .legal-subitem > p.uc77-text {
+    margin-bottom: 0 !important;
+    padding-bottom: 0 !important;
 }
 
-/* Tekst w wewnętrznych podpunktach */
-.legal-subitem p {
-    font-size: 15.5px;
-    line-height: 1.8;
-    color: #344456;
+.important-section .legal-subitem > p.uc77-text + p.uc77-text {
+    margin-top: 3px !important;
 }
 
-/* Większe i wyraźniejsze nagłówki podpunktów */
-.legal-subitem summary {
-    font-size: 16px;
-    font-weight: 650;
-    line-height: 1.5;
-    padding-top: 17px;
-    padding-bottom: 17px;
+/* Ujednolicenie wielkości tekstu w dokumentach prawnych */
+.important-section .legal-subitem .legal-reference p {
+    font-size: 16px !important;
+    line-height: 1.7 !important;
+    color: #263445 !important;
 }
 
-/* Większe nagłówki sekcji */
-.legal-content h4 {
-    font-size: 18px;
-    line-height: 1.5;
-    margin: 22px 0 12px;
+/* Drugi tekst w bloku prawnym */
+.important-section .legal-subitem .legal-reference p + p {
+    font-size: 16px !important;
+    line-height: 1.7 !important;
 }
 
-/* Więcej miejsca na tekst w blokach prawnych */
-.legal-reference {
-    padding: 20px 22px;
-}
-
-.legal-reference p {
-    font-size: 15.5px;
-    line-height: 1.8;
-}
-
-/* Większe kafelki z progami */
-.legal-threshold {
-    padding: 20px;
-}
-
-.legal-threshold strong {
-    font-size: 28px;
-}
-
-.legal-threshold p {
-    font-size: 15px;
-    line-height: 1.7;
-}
-
-/* Czytelniejsza informacja o statusie UC77 */
-.legal-note {
-    padding: 18px 20px;
-}
-
-.legal-note p {
-    font-size: 15.5px;
-    line-height: 1.8;
-}
-
-/* Przyciski z dokumentami */
-.uc77-button {
-    font-size: 15px;
-    padding: 14px 23px;
-}
-
-/* Wersja mobilna */
 @media (max-width: 600px) {
-    .faq-item > p,
-    .faq-item > .legal-content,
-    .legal-subitem p {
-        font-size: 15px;
-        line-height: 1.75;
-    }
-
-    .legal-subitem summary {
-        font-size: 15px;
+    .important-section .legal-subitem .legal-reference p {
+        font-size: 15px !important;
     }
 }
 
 
-/* Usunięcie nadmiernych pustych przestrzeni w kafelkach */
-.faq-item {
-    min-height: unset !important;
-    height: auto !important;
+/* =====================================
+   PODSTAWA PRAWNA – NOWY WYGLĄD
+   ===================================== */
+
+/* Główny kontener */
+.important-section {
+    background: linear-gradient(135deg, #0B1F3A, #1E3A8A);
+    padding: 38px 30px;
+    border-radius: 20px;
+    margin: 20px auto;
+    box-shadow: 0 10px 28px rgba(11,31,58,0.12);
+}
+
+.important-section .section-title {
+    color: #fff;
+    font-size: 32px;
+    margin-bottom: 22px;
+}
+
+/* Główne rozwijane sekcje */
+.important-section .faq-item {
+    background: #fff !important;
+    border: 1px solid #E2E8F0 !important;
+    border-left: 4px solid #22C55E !important;
+    border-radius: 11px !important;
+    margin: 0 0 10px !important;
     padding: 0 !important;
-    margin-bottom: 12px !important;
+    overflow: hidden;
 }
 
-/* Nagłówki głównych kafelków */
-.faq-item > summary {
-    padding: 15px 20px !important;
-    min-height: unset !important;
-    line-height: 1.4 !important;
+/* Nagłówki główne */
+.important-section .faq-item > summary {
+    padding: 15px 19px !important;
+    font-size: 15px;
+    line-height: 1.45;
+    font-weight: 700;
+    color: #0B1F3A;
+    background: #fff;
 }
 
-/* Treść po rozwinięciu głównego kafelka */
-.faq-item > p,
-.faq-item > .legal-content {
-    padding: 12px 20px 16px !important;
+/* Treść głównej odpowiedzi */
+.important-section .faq-item > .legal-content,
+.important-section .faq-item > p {
+    padding: 10px 19px 16px !important;
     margin: 0 !important;
 }
 
-/* Wewnętrzne rozwijane kafelki */
-.legal-subitem {
-    min-height: unset !important;
-    height: auto !important;
-    padding: 0 14px !important;
-    margin: 8px 0 !important;
+/* Wewnętrzne rozwijane pytania */
+.important-section .legal-subitem {
+    background: transparent !important;
+    border: 0 !important;
+    border-radius: 0 !important;
+    padding: 0 !important;
+    margin: 7px 0 10px !important;
 }
 
-/* Nagłówki wewnętrznych kafelków */
-.legal-subitem > summary {
-    padding: 12px 24px 12px 0 !important;
-    line-height: 1.4 !important;
+/* Nagłówki wewnętrzne */
+.important-section .legal-subitem > summary {
+    background: #F1F5F9 !important;
+    border: 1px solid #E2E8F0 !important;
+    border-radius: 8px !important;
+    padding: 12px 15px !important;
+    font-size: 14px !important;
+    line-height: 1.45;
+    font-weight: 650;
+    color: #17345B !important;
 }
 
-/* Tekst wewnątrz podpunktów */
-.legal-subitem > p,
-.legal-subitem > .legal-reference,
-.legal-subitem > .legal-thresholds,
-.legal-subitem > .legal-note {
-    margin-top: 8px !important;
-    margin-bottom: 12px !important;
+.important-section .legal-subitem > summary:hover {
+    background: #EAF3F0 !important;
 }
 
-/* Usunięcie nadmiernych marginesów akapitów */
-.legal-content p,
-.legal-subitem p {
-    margin-top: 0;
-    margin-bottom: 10px;
-}
-
-/* Bez pustej przestrzeni na końcu treści */
-.legal-content > :last-child,
-.legal-subitem > :last-child {
-    margin-bottom: 0 !important;
-}
-
-
-/* Zmniejszenie odstępu między akapitami w podpunkcie UC77 */
-.legal-subitem p {
-    margin-top: 0 !important;
-    margin-bottom: 8px !important;
+/* Odpowiedzi tekstowe */
+.important-section .legal-subitem > p,
+.important-section .legal-subitem > p.uc77-text {
+    color: #374151 !important;
+    font-size: 15px !important;
     line-height: 1.65 !important;
+    padding: 0 !important;
+    margin: 0 0 7px !important;
 }
 
-.legal-subitem p + p {
-    margin-top: 0 !important;
+/* Dwa akapity UC77 */
+.important-section .legal-subitem > p.uc77-text + p.uc77-text {
+    margin-top: 5px !important;
 }
 
+/* Dokumenty prawne */
+.important-section .legal-reference {
+    background: #F8FAFC !important;
+    border: 1px solid #E2E8F0 !important;
+    border-radius: 9px !important;
+    padding: 13px 16px !important;
+    margin: 10px 0 !important;
+}
+
+.important-section .legal-reference strong {
+    display: block;
+    font-size: 14px;
+    color: #0B1F3A;
+    margin-bottom: 5px;
+}
+
+.important-section .legal-reference p {
+    font-size: 15px !important;
+    line-height: 1.65 !important;
+    margin: 0 0 6px !important;
+    color: #374151 !important;
+}
+
+/* Progi energetyczne */
+.important-section .legal-thresholds {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+    margin: 17px 0 !important;
+}
+
+.important-section .legal-threshold {
+    background: #F0FDF4 !important;
+    border: 1px solid #BBF7D0 !important;
+    border-radius: 9px !important;
+    padding: 14px !important;
+}
+
+.important-section .legal-threshold strong {
+    font-size: 24px !important;
+    color: #15803D;
+    margin-bottom: 4px;
+}
+
+.important-section .legal-threshold p {
+    font-size: 13px !important;
+    line-height: 1.55 !important;
+    margin: 0 !important;
+}
+
+/* Informacje ważne */
+.important-section .legal-note {
+    background: #FFFBEB !important;
+    border-left: 4px solid #F59E0B !important;
+    border-radius: 7px !important;
+    padding: 12px 15px !important;
+    margin: 12px 0 !important;
+    font-size: 14px;
+    line-height: 1.6;
+    color: #78350F;
+}
+
+.important-section .legal-note p {
+    margin: 4px 0 0 !important;
+}
+
+/* Przyciski do dokumentów */
+.important-section .uc77-button {
+    display: inline-flex !important;
+    align-items: center;
+    gap: 8px;
+    width: auto !important;
+    padding: 9px 14px !important;
+    margin: 7px 0 10px !important;
+    background: #16834B !important;
+    border: 1px solid #16834B !important;
+    border-radius: 7px !important;
+    color: white !important;
+    font-size: 13px !important;
+    font-weight: 600;
+    box-shadow: none !important;
+}
+
+.important-section .uc77-button:hover {
+    background: #116B3D !important;
+    transform: translateY(-1px);
+}
+
+.important-section .uc77-button-arrow {
+    font-size: 15px !important;
+}
+
+/* Animacja */
+.important-section details[open] > summary {
+    color: #166534 !important;
+}
+
+/* Wersja mobilna */
+@media(max-width: 650px) {
+    .important-section {
+        padding: 23px 14px;
+        border-radius: 15px;
+    }
+
+    .important-section .section-title {
+        font-size: 25px;
+        margin-bottom: 17px;
+    }
+
+    .important-section .faq-item > summary {
+        padding: 13px 14px !important;
+        font-size: 14px;
+    }
+
+    .important-section .faq-item > .legal-content {
+        padding: 9px 13px 13px !important;
+    }
+
+    .important-section .legal-subitem > summary {
+        padding: 11px 12px !important;
+    }
+
+    .important-section .legal-thresholds {
+        grid-template-columns: 1fr;
+    }
+
+    .important-section .legal-subitem > p,
+    .important-section .legal-reference p {
+        font-size: 14px !important;
+    }
+}
+
+/* LEPSZE ODSTĘPY TEKSTU W ROZWIJANYCH ZAKŁADKACH */
+
+.important-section .legal-subitem[open] > p {
+    padding: 12px 16px 10px !important;
+    margin: 0 !important;
+    font-size: 15px !important;
+    line-height: 1.75 !important;
+    color: #374151 !important;
+    text-align: left;
+}
+
+/* Odstęp pomiędzy kolejnymi akapitami */
+.important-section .legal-subitem[open] > p + p {
+    padding-top: 5px !important;
+}
+
+/* Dokumenty i dodatkowe informacje */
+.important-section .legal-subitem[open] > .legal-reference,
+.important-section .legal-subitem[open] > .legal-thresholds,
+.important-section .legal-subitem[open] > .legal-note {
+    margin-left: 16px !important;
+    margin-right: 16px !important;
+}
+
+/* Przyciski do dokumentów */
+.important-section .legal-subitem[open] > .uc77-button {
+    margin-left: 16px !important;
+}
+
+/* Wersja mobilna */
+@media (max-width: 650px) {
+    .important-section .legal-subitem[open] > p {
+        padding: 10px 12px !important;
+        font-size: 14px !important;
+        line-height: 1.7 !important;
+    }
+
+    .important-section .legal-subitem[open] > .legal-reference,
+    .important-section .legal-subitem[open] > .legal-thresholds,
+    .important-section .legal-subitem[open] > .legal-note {
+        margin-left: 12px !important;
+        margin-right: 12px !important;
+    }
+
+    .important-section .legal-subitem[open] > .uc77-button {
+        margin-left: 12px !important;
+    }
+}
+
+/* USTAWA I DYREKTYWA – POPRAWIONE FORMATOWANIE */
+
+.important-section .legal-subitem .legal-reference {
+    text-align: left !important;
+    padding: 12px 16px !important;
+    margin: 10px 0 !important;
+}
+
+/* Nazwy dokumentów */
+.important-section .legal-subitem .legal-reference strong {
+    display: block !important;
+    text-align: left !important;
+    font-size: 13px !important;
+    line-height: 1.4 !important;
+    margin-bottom: 6px !important;
+}
+
+/* Treść ustawy i dyrektywy */
+.important-section .legal-subitem .legal-reference p {
+    text-align: left !important;
+    font-size: 15px !important;
+    line-height: 1.65 !important;
+    margin: 0 0 9px !important;
+    padding: 0 !important;
+    color: #374151 !important;
+}
+
+/* Przyciski z linkami */
+.important-section .legal-subitem .legal-reference .uc77-button {
+    display: inline-flex !important;
+    width: auto !important;
+    margin: 3px 0 0 !important;
+    padding: 7px 11px !important;
+    font-size: 12px !important;
+}
+
+/* Telefon */
+@media (max-width: 650px) {
+    .important-section .legal-subitem .legal-reference {
+        padding: 11px 12px !important;
+    }
+
+    .important-section .legal-subitem .legal-reference p {
+        font-size: 13px !important;
+        line-height: 1.5 !important;
+    }
+}
+
+/* Większe nazwy dokumentów prawnych */
+.important-section .legal-subitem .legal-reference strong {
+    font-size: 17px !important;
+    font-weight: 700 !important;
+    line-height: 1.5 !important;
+    color: #0B1F3A !important;
+    margin-bottom: 8px !important;
+}
 
 </style>
 </head>
@@ -1714,22 +1866,21 @@ Raport przesłany na e-mail
             <div class="legal-thresholds">
                 <div class="legal-threshold">
                     <strong>10 TJ</strong>
-                    <p>Proponowany próg obowiązku przeprowadzenia audytu energetycznego.</p>
+                    Proponowany próg obowiązku przeprowadzenia audytu energetycznego.
                 </div>
 
                 <div class="legal-threshold">
                     <strong>85 TJ</strong>
-                    <p>Proponowany próg obowiązku wdrożenia certyfikowanego systemu zarządzania energią.</p>
+                    Proponowany próg obowiązku wdrożenia certyfikowanego systemu zarządzania energią.
                 </div>
             </div>
 
             <div class="legal-note">
                 <strong>Ważne:</strong>
-                <p>
                     UC77 jest projektem legislacyjnym, a nie obowiązującym aktem prawnym.
                     Ostateczny zakres obowiązków należy ustalać na podstawie przepisów
                     obowiązujących w dacie dokonywania oceny.
-                </p>
+                
             </div>
 
             
