@@ -1263,6 +1263,267 @@ width:100%;
     margin-bottom: 8px !important;
 }
 
+
+/* =========================================
+   WSPÓŁTWÓRCY PROJEKTU – KAFELKI FIRM
+========================================= */
+
+.project-partners {
+    padding: 65px 0 20px;
+    margin-top: 45px;
+    border-top: 1px solid #e5eaf1;
+}
+
+.project-partners-heading {
+    text-align: center;
+    max-width: 760px;
+    margin: 0 auto 35px;
+}
+
+.project-partners-heading .section-label {
+    display: inline-block;
+    color: #22a35a;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    margin-bottom: 12px;
+}
+
+.project-partners-heading h2 {
+    color: #0B1F3A;
+    font-size: 30px;
+    font-weight: 800;
+    margin: 0 0 14px;
+}
+
+.project-partners-heading p {
+    color: #64748b;
+    font-size: 15px;
+    line-height: 1.7;
+    margin: 0;
+}
+
+.project-partners-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px;
+    align-items: stretch;
+}
+
+.project-partner-card {
+    background: #ffffff;
+    border: 1px solid #e5eaf1;
+    border-radius: 18px;
+    padding: 30px;
+    box-shadow: 0 8px 28px rgba(11, 31, 58, 0.06);
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.project-partner-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 14px 35px rgba(11, 31, 58, 0.10);
+}
+
+.project-partner-top {
+    padding-bottom: 20px;
+    border-bottom: 1px solid #e5eaf1;
+    margin-bottom: 20px;
+}
+
+.project-partner-name {
+    color: #0B1F3A;
+    font-size: 23px;
+    font-weight: 800;
+    line-height: 1.3;
+    margin: 0 0 8px;
+}
+
+.project-partner-specialty {
+    color: #22a35a;
+    font-size: 13px;
+    font-weight: 700;
+    line-height: 1.5;
+}
+
+.project-partner-description {
+    color: #475569;
+    font-size: 14px;
+    line-height: 1.75;
+    margin: 0 0 22px;
+}
+
+.project-partner-details {
+    display: grid;
+    gap: 12px;
+    margin-top: auto;
+    padding-top: 18px;
+    border-top: 1px solid #e5eaf1;
+}
+
+.project-partner-detail {
+    display: grid;
+    grid-template-columns: 90px minmax(0, 1fr);
+    gap: 10px;
+    font-size: 13px;
+    line-height: 1.5;
+}
+
+.project-partner-detail-label {
+    color: #64748b;
+    font-weight: 600;
+}
+
+.project-partner-detail-value {
+    color: #0B1F3A;
+    overflow-wrap: anywhere;
+}
+
+.project-partner-detail-value a {
+    color: #0B1F3A;
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+.project-partner-detail-value a:hover {
+    color: #22a35a;
+    text-decoration: underline;
+}
+
+.project-partner-website {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    color: #159653 !important;
+    font-weight: 700;
+    margin-top: 5px;
+}
+
+@media (max-width: 768px) {
+    .project-partners {
+        padding-top: 45px;
+        margin-top: 35px;
+    }
+
+    .project-partners-heading h2 {
+        font-size: 25px;
+    }
+
+    .project-partners-grid {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+
+    .project-partner-card {
+        padding: 24px;
+    }
+}
+
+@media (max-width: 420px) {
+    .project-partner-detail {
+        grid-template-columns: 1fr;
+        gap: 3px;
+    }
+}
+
+
+/* POPRAWKA WYMIARÓW KAFELKÓW FIRM */
+
+.project-partners {
+    max-width: 1150px;
+    width: calc(100% - 40px);
+    margin: 35px auto 20px;
+    padding: 45px 0 15px;
+}
+
+.project-partners-heading {
+    max-width: 720px;
+    margin: 0 auto 28px;
+}
+
+.project-partners-heading h2 {
+    font-size: 27px;
+    margin-bottom: 10px;
+}
+
+.project-partners-heading p {
+    font-size: 14px;
+    line-height: 1.65;
+}
+
+.project-partners-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+    align-items: stretch;
+}
+
+.project-partner-card {
+    padding: 23px 24px;
+    border-radius: 16px;
+    box-shadow: 0 5px 20px rgba(11, 31, 58, 0.05);
+    min-width: 0;
+}
+
+.project-partner-top {
+    padding-bottom: 15px;
+    margin-bottom: 15px;
+}
+
+.project-partner-name {
+    font-size: 20px;
+    margin-bottom: 6px;
+}
+
+.project-partner-specialty {
+    font-size: 12px;
+}
+
+.project-partner-description {
+    font-size: 13px;
+    line-height: 1.65;
+    margin-bottom: 16px;
+}
+
+.project-partner-details {
+    gap: 9px;
+    padding-top: 15px;
+}
+
+.project-partner-detail {
+    grid-template-columns: 78px minmax(0, 1fr);
+    gap: 8px;
+    font-size: 12px;
+    line-height: 1.5;
+}
+
+.project-partner-website {
+    margin-top: 2px;
+}
+
+/* TELEFONY I MNIEJSZE EKRANY */
+@media (max-width: 768px) {
+    .project-partners {
+        width: calc(100% - 30px);
+        padding-top: 35px;
+    }
+
+    .project-partners-grid {
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+
+    .project-partner-card {
+        padding: 21px;
+    }
+
+    .project-partners-heading h2 {
+        font-size: 23px;
+    }
+}
+
+
 </style>
 </head>
 
@@ -1938,6 +2199,168 @@ Raport przesłany na e-mail
 </div>
 
 </section>
+
+
+<!-- WSPÓŁTWÓRCY PROJEKTU -->
+<div class="project-partners">
+
+    <div class="project-partners-heading">
+        <span class="section-label">Nasz projekt</span>
+        <h2>Współtwórcy Energia50001.pl</h2>
+        <p>
+            Projekt Energia50001.pl powstał dzięki współpracy dwóch
+            zespołów specjalizujących się w efektywności energetycznej.
+            Łączymy wiedzę inżynierską, doświadczenie i praktyczne
+            podejście do zarządzania energią, aby wspierać przedsiębiorstwa
+            w podejmowaniu świadomych decyzji energetycznych.
+        </p>
+    </div>
+
+    <div class="project-partners-grid">
+
+        <!-- TRIENergy -->
+        <div class="project-partner-card">
+
+            <div class="project-partner-top">
+                <h3 class="project-partner-name">
+                    TriEnergy Sp. z o.o.
+                </h3>
+                <div class="project-partner-specialty">
+                    Doradztwo energetyczne • Optymalizacja kosztów energii
+                </div>
+            </div>
+
+            <p class="project-partner-description">
+                TriEnergy wspiera przedsiębiorstwa, przemysł i samorządy
+                w efektywnym zarządzaniu energią. Specjalizuje się
+                w audytach energetycznych, optymalizacji kosztów zakupu
+                energii, analizie śladu węglowego, rozwiązaniach OZE
+                oraz wdrażaniu działań poprawiających efektywność
+                energetyczną.
+            </p>
+
+            <div class="project-partner-details">
+
+                <div class="project-partner-detail">
+                    <span class="project-partner-detail-label">Adres</span>
+                    <span class="project-partner-detail-value">
+                        ul. Ks. Bpa. Bednorza 2a–6,
+                        40-384 Katowice
+                    </span>
+                </div>
+
+                <div class="project-partner-detail">
+                    <span class="project-partner-detail-label">NIP</span>
+                    <span class="project-partner-detail-value">
+                        634-289-64-22
+                    </span>
+                </div>
+
+                <div class="project-partner-detail">
+                    <span class="project-partner-detail-label">Telefon</span>
+                    <span class="project-partner-detail-value">
+                        <a href="tel:+48530112530">+48 530 112 530</a>
+                        <br>
+                        <a href="tel:+48530112532">+48 530 112 532</a>
+                    </span>
+                </div>
+
+                <div class="project-partner-detail">
+                    <span class="project-partner-detail-label">E-mail</span>
+                    <span class="project-partner-detail-value">
+                        <a href="mailto:biuro@trienergy.com.pl">
+                            biuro@trienergy.com.pl
+                        </a>
+                    </span>
+                </div>
+
+                <div class="project-partner-detail">
+                    <span class="project-partner-detail-label">Strona</span>
+                    <span class="project-partner-detail-value">
+                        <a class="project-partner-website"
+                           href="https://www.trienergy.com.pl/"
+                           target="_blank" rel="noopener noreferrer">
+                            www.trienergy.com.pl →
+                        </a>
+                    </span>
+                </div>
+
+            </div>
+        </div>
+
+        <!-- NOWA ENERGIA -->
+        <div class="project-partner-card">
+
+            <div class="project-partner-top">
+                <h3 class="project-partner-name">
+                    Nowa Energia. Doradcy Energetyczni
+                </h3>
+                <div class="project-partner-specialty">
+                    Audyty energetyczne • Zarządzanie energią
+                </div>
+            </div>
+
+            <p class="project-partner-description">
+                Nowa Energia to zespół doświadczonych specjalistów
+                działających w obszarze efektywności energetycznej,
+                zarządzania energią i ochrony środowiska. Firma realizuje
+                audyty energetyczne budynków i przedsiębiorstw, analizy
+                OZE, planowanie energetyczne oraz usługi pomiarowe,
+                wspierając klientów w ograniczaniu zużycia energii
+                i kosztów eksploatacyjnych.
+            </p>
+
+            <div class="project-partner-details">
+
+                <div class="project-partner-detail">
+                    <span class="project-partner-detail-label">Adres</span>
+                    <span class="project-partner-detail-value">
+                        ul. Armii Krajowej 67
+                        (wejście od ul. Głogowskiej),
+                        40-671 Katowice
+                    </span>
+                </div>
+
+                <div class="project-partner-detail">
+                    <span class="project-partner-detail-label">NIP</span>
+                    <span class="project-partner-detail-value">
+                        954-273-98-93
+                    </span>
+                </div>
+
+                <div class="project-partner-detail">
+                    <span class="project-partner-detail-label">Telefon</span>
+                    <span class="project-partner-detail-value">
+                        <a href="tel:+48322095546">+48 32 209 55 46</a>
+                    </span>
+                </div>
+
+                <div class="project-partner-detail">
+                    <span class="project-partner-detail-label">E-mail</span>
+                    <span class="project-partner-detail-value">
+                        <a href="mailto:biuro@nowa-energia.pl">
+                            biuro@nowa-energia.pl
+                        </a>
+                    </span>
+                </div>
+
+                <div class="project-partner-detail">
+                    <span class="project-partner-detail-label">Strona</span>
+                    <span class="project-partner-detail-value">
+                        <a class="project-partner-website"
+                           href="https://nowa-energia.pl/"
+                           target="_blank" rel="noopener noreferrer">
+                            www.nowa-energia.pl →
+                        </a>
+                    </span>
+                </div>
+
+            </div>
+        </div>
+
+    </div>
+</div>
+<!-- KONIEC WSPÓŁTWÓRCÓW PROJEKTU -->
 
 <section id="kontakt">
 
