@@ -1837,24 +1837,26 @@ Raport przesłany na e-mail
 
     <!-- PODSUMOWANIE ENERGII -->
 
-    <div class="energy-summary">
+   
+<div class="energy-summary">
 
-        <div>
-            <small>Średnie zużycie roczne</small>
-            <strong id="finalAverageTJ">0,000 TJ</strong>
-        </div>
-
-        <div>
-            <small>Odpowiednik energetyczny</small>
-            <strong id="finalAverageGWh">0,000 GWh</strong>
-        </div>
-
-        <div>
-            <small>Zakres danych</small>
-            <strong id="finalYears">0/3 lata</strong>
-        </div>
-
+    <div>
+        <small>Średnie roczne zużycie energii</small>
+        <strong id="finalAverageMWh">0,000 MWh</strong>
     </div>
+
+    <div>
+        <small>Odpowiednik energetyczny</small>
+        <strong id="finalEquivalentTJ">0,000 TJ</strong>
+    </div>
+
+    <div>
+        <small>Zakres danych</small>
+        <strong id="finalYears">0/3 lata</strong>
+    </div>
+
+</div>
+
 
     <!-- INFORMACJA O RAPORCIE -->
 
@@ -1878,7 +1880,7 @@ Raport przesłany na e-mail
 
             <li>Dane przedsiębiorstwa</li>
             <li>Bilans energetyczny za poszczególne lata</li>
-            <li>Średnie zużycie energii w TJ i GWh</li>
+            <li>Średnie zużycie energii w MWh oraz odpowiednik energetyczny w TJ</li>
             <li>Informacje z ankiety przedsiębiorstwa</li>
             <li>Wstępną analizę obowiązków energetycznych</li>
 
@@ -3017,12 +3019,14 @@ function generateEnergyReport() {
         }
     };
 
-    // Pokazujemy wyłącznie krótkie podsumowanie
-    document.getElementById("finalAverageTJ").textContent =
-        formatNumber(energy.average / 1000) + " TJ";
+   
+// Pokazujemy krótkie podsumowanie
 
-    document.getElementById("finalAverageGWh").textContent =
-        formatNumber(energy.average / 3600) + " GWh";
+document.getElementById("finalAverageMWh").textContent =
+    formatNumber(energy.average / 3.6) + " MWh";
+
+document.getElementById("finalEquivalentTJ").textContent =
+    formatNumber(energy.average / 1000) + " TJ";
 
     document.getElementById("finalYears").textContent =
         energy.completed + "/3 lata";
@@ -3097,8 +3101,8 @@ document.getElementById("sendEnergyReport")
             employees: getValue("employees"),
             locations: getValue("locations"),
 
+            averageMWh: formatNumber(energy.average / 3.6),
             averageTJ: formatNumber(energy.average / 1000),
-            averageGWh: formatNumber(energy.average / 3600),
             completedYears: energy.completed,
 
             yearlyResults: yearlyResults,
