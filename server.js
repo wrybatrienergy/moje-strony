@@ -842,7 +842,7 @@ function createPDF(data, includeContact = false) {
                 .stroke()
                 .restore();
 
-            pdfText(doc, formatPdfNumber(data.averageTJ), 62, 535, 460, {
+            pdfText(doc, formatPdfNumber(data.averageMWh), 62, 535, 460, {
                 size: 34,
                 color: PDF_COLORS.white,
                 lineGap: 0
@@ -850,7 +850,7 @@ function createPDF(data, includeContact = false) {
 
             pdfText(
                 doc,
-                "Średnie roczne zużycie energii [TJ]",
+                "Średnie roczne zużycie energii [MWh]",
                 66,
                 580,
                 450,
@@ -863,7 +863,7 @@ function createPDF(data, includeContact = false) {
 
             pdfText(
                 doc,
-                `${formatPdfNumber(data.averageGWh)} GWh / rok`,
+                `${formatPdfNumber(data.averageTJ)} TJ / rok`,
                 62,
                 620,
                 450,
@@ -927,24 +927,24 @@ function createPDF(data, includeContact = false) {
             const cardWidth = (495 - cardGap) / 2;
 
             pdfMetricCard(
-                doc,
-                50,
-                145,
-                cardWidth,
-                82,
-                formatPdfNumber(data.averageTJ) + " TJ",
-                "Średnie roczne zużycie energii"
-            );
+    doc,
+    50,
+    145,
+    cardWidth,
+    82,
+    formatPdfNumber(data.averageMWh) + " MWh",
+    "Średnie roczne zużycie energii"
+);
 
-            pdfMetricCard(
-                doc,
-                50 + cardWidth + cardGap,
-                145,
-                cardWidth,
-                82,
-                formatPdfNumber(data.averageGWh) + " GWh",
-                "Odpowiednik energetyczny"
-            );
+          pdfMetricCard(
+    doc,
+    50 + cardWidth + cardGap,
+    145,
+    cardWidth,
+    82,
+    formatPdfNumber(data.averageTJ) + " TJ",
+    "Odpowiednik energetyczny"
+);
 
             pdfMetricCard(
                 doc,
@@ -988,7 +988,7 @@ function createPDF(data, includeContact = false) {
 
             pdfText(
                 doc,
-                `${formatPdfNumber(data.averageTJ)} TJ średniego rocznego zużycia energii`,
+                `${formatPdfNumber(data.averageMWh)} MWh średniego rocznego zużycia energii`,
                 68,
                 resultY + 39,
                 455,
@@ -1066,21 +1066,21 @@ function createPDF(data, includeContact = false) {
 
             index = 0;
 
-            y = pdfField(
-                doc,
-                "Średnie zużycie energii",
-                `${clean(data.averageTJ)} TJ`,
-                y,
-                index++
-            );
+           y = pdfField(
+    doc,
+    "Średnie zużycie energii",
+    `${clean(data.averageMWh)} MWh`,
+    y,
+    index++
+);
 
-            y = pdfField(
-                doc,
-                "Odpowiednik energetyczny",
-                `${clean(data.averageGWh)} GWh`,
-                y,
-                index++
-            );
+y = pdfField(
+    doc,
+    "Odpowiednik energetyczny",
+    `${clean(data.averageTJ)} TJ`,
+    y,
+    index++
+);
 
             y = pdfField(
                 doc,
@@ -1505,11 +1505,11 @@ app.post("/api/send-report", async (req, res) => {
                         ["Liczba lokalizacji", data.locations]
                     ])}
 
-                    ${emailSection("3. Bilans energetyczny", [
-                        ["Średnie zużycie energii", clean(data.averageTJ) + " TJ"],
-                        ["Odpowiednik energetyczny", clean(data.averageGWh) + " GWh"],
-                        ["Liczba uzupełnionych lat", data.completedYears]
-                    ])}
+                   ${emailSection("3. Bilans energetyczny", [
+    ["Średnie zużycie energii", clean(data.averageMWh) + " MWh"],
+    ["Odpowiednik energetyczny", clean(data.averageTJ) + " TJ"],
+    ["Liczba uzupełnionych lat", data.completedYears]
+])}
 
                     ${emailSection("4. Roczne zużycie energii", yearlyRows)}
 
